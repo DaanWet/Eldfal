@@ -1,0 +1,32 @@
+---
+type: pc
+speler: 
+ras: 
+klasse: 
+status: levend
+tags: [pc, party]
+---
+
+# Lily
+
+## Beschrijving
+- Lid van de party.
+- Dochter van [[Maaria Lavender]] en [[Gerald]].
+
+## Rol in de party
+- Lid van de party.
+
+## Eerste verschijning
+[[Sessie 03]]
+
+## Verschijningen
+- [[Sessie 03]] — een bekende van Lily wordt in het riool aangevallen door ratten; Lily verblijft bij [[Ganalor]].
+- [[Sessie 07]] — sluipt mee [[Domo]]'s huis binnen; gaat 2 keer down in het gevecht in de tombe.
+- [[Sessie 10]] — herkent bij de nachtelijke overval haar vader [[Gerald]] ([[Ontketend Verzet]]).
+- [[Sessie 11]] — haalt geitenmelk op de markt; koopt met [[Elekas]] paddo's van een dark elf; merkt 's nachts de diefstal op.
+- [[Sessie 13]] — geneest de verlamde [[Tazoj Baenana|Tazoj]]; herenigt met haar moeder [[Maaria Lavender]] en blijft bij haar in [[Gaeki]].
+- [[Sessie 14]] — gast op de galabal; verkoopt [[Elekas]] een shortsword.
+- [[Sessie 15]] — springt het portaal in; checkt het 'andere plane'; vecht mee om [[Tazoj Baenana|Tazoj]] te kalmeren.
+
+## Notities
+- Niet apart vermeld in de canon-Personenlijst, wel als familie/kennis genoemd.

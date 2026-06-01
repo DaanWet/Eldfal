@@ -1,0 +1,27 @@
+---
+type: npc
+status: levend
+factie: Kaarsraad
+locatie: 
+tags: [npc]
+---
+
+# Ian Tesperen
+
+## Beschrijving
+- Abjuration wizard van de [[Kaarsraad]].
+
+## Relatie tot de party
+- 
+
+## Eerste verschijning
+[[Sessie 01]]
+
+## Verschijningen
+- [[Sessie 01]] — stuurt een brief om hem 's avonds te ontmoeten op de brug in ZW; de party wil hem spreken. Mogelijk onschuldig.
+- [[Sessie 04]] — geeft de party een envelop (brief + amulet) om naar [[Maaria Lavender]] in [[Gaeki]] te brengen; bevestigt dat het eventueel in orde is via [[Jenny]].
+- [[Sessie 10]] — geeft [[Elekas]] stealth-training in [[Frelsi]] (die faalt).
+- [[Sessie 11]] — traint [[Elekas]] in een verlaten gebouw (eerste notch gehaald); tipt dat de elemental blender bij [[Bellum]] te krijgen is.
+
+## Notities
+- In sessie 1 gespeld als 'Ian Tepeseren' (variant).

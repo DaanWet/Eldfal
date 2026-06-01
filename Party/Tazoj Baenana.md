@@ -1,0 +1,37 @@
+---
+type: pc
+speler:
+ras: Drow
+klasse:
+status: levend
+tags: [pc, party]
+---
+
+# Tazoj Baenana
+
+## Beschrijving
+- Drow.
+- De party komt hem tegen terwijl hij een [[Shadow demon]] stalkte; hij sluit zich aan bij de party.
+
+## Rol in de party
+- Lid van de party (trekt zeker vanaf [[Sessie 05]] met de party op).
+
+## Eerste verschijning
+[[Sessie 04]]
+
+## Verschijningen
+- [[Sessie 04]] — verschijnt 's nachts als een drow ('Boenana' in de notitie) die blijkbaar de [[Shadow demon]] stalkte; de party wordt gewekt door [[Lurx]] zijn wargong.
+- [[Sessie 05]] — verkent met [[Lurx]] de [[Goblin-outpost]] en brengt [[Schnitzel]] mee terug; trekt samen met [[Lurx]] zijn broek af en doet "de helikopter".
+- [[Sessie 06]] — gooit een wapen naar de wolven; gaat met [[Elekas]] naar het huis van de krijsende kinderen.
+- [[Sessie 07]] — sluipt mee [[Domo]]'s huis binnen.
+- [[Sessie 08]] — triggert de pijlenval opnieuw, voor de lol.
+- [[Sessie 10]] — zoekt naar portals; springt in een gevonden portaal; wil het overmorgen sluiten.
+- [[Sessie 11]] — zoekt mee in het riolenstelsel.
+- [[Sessie 12]] — verwart de party en praat random met een mot.
+- [[Sessie 13]] — raakt verlamd na het drinken van een potion van [[Vrij]]; door [[Lily]] genezen.
+- [[Sessie 14]] — loopt random weg tijdens het ontbijt; wordt voor de galabal ingedeeld als personeel.
+- [[Sessie 15]] — springt het portaal in; na [[Bazyr]]'s verdwijning keert hij zich tegen de party tot hij gekalmeerd wordt.
+
+## Notities
+- In sessie 4 genoteerd als drow 'Boenana' — vermoedelijk Tazoj Baenana (canon: Baenana).
+- Canon: "Drow die we tegenkomen en die een demon bleek te stalken. Hij joint uiteindelijk onze party."

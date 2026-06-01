@@ -1,0 +1,10 @@
+/* Supercharged Links — interne links kleuren per categorie
+   (zelfde kleuren als de graph-kleurgroepen) */
+
+[data-link-tags*="#locatie" i] { color: #43a047 !important; }  /* Locaties  */
+[data-link-tags*="#npc"     i] { color: #1e88e5 !important; }  /* NPCs      */
+[data-link-tags*="#factie"  i] { color: #e53935 !important; }  /* Factions  */
+[data-link-tags*="#quest"   i] { color: #fb8c00 !important; }  /* Quests    */
+[data-link-tags*="#item"    i] { color: #8e24aa !important; }  /* Items     */
+[data-link-tags*="#party"   i] { color: #00897b !important; }  /* Party     */
+[data-link-tags*="#sessie"  i] { color: #757575 !important; }  /* Sessions  */

@@ -1,0 +1,317 @@
+{
+  "main": {
+    "id": "0dc886f7e46f001e",
+    "type": "split",
+    "children": [
+      {
+        "id": "c9f5127f6da7a73b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f2b22ce1db4dcf51",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Party/Donno.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Donno"
+            },
+            "group": "dc00970efdd87dc8"
+          }
+        ]
+      },
+      {
+        "id": "458bd28c2f4da328",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "14905853851f3e0d",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Party/Donno.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "-path:_ -path:\"Sessions/\"",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": true,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [
+                    {
+                      "query": "tag:#locatie",
+                      "color": {
+                        "a": 1,
+                        "rgb": 4431943
+                      }
+                    },
+                    {
+                      "query": "path:\"NPCs\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 2001125
+                      }
+                    },
+                    {
+                      "query": "path:\"Factions\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 15022389
+                      }
+                    },
+                    {
+                      "query": "path:\"Quests\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 16485376
+                      }
+                    },
+                    {
+                      "query": "path:\"Items\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 9315498
+                      }
+                    },
+                    {
+                      "query": "path:\"Party\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 35195
+                      }
+                    },
+                    {
+                      "query": "path:\"Sessions\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 7697781
+                      }
+                    }
+                  ],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1.01875,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.9999999999999991,
+                  "close": false
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Grafiek van Donno"
+            },
+            "group": "dc00970efdd87dc8"
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b3ffbb887cc7b9c4",
+    "type": "split",
+    "children": [
+      {
+        "id": "fd7f850c33de659c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c15f107a1266408",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Verkenner"
+            }
+          },
+          {
+            "id": "a2a88f5e6424c995",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Zoeken"
+            }
+          },
+          {
+            "id": "03451b9a602e5417",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bladwijzers"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "bc7cb3c079c6876d",
+    "type": "split",
+    "children": [
+      {
+        "id": "68e58f50a025a3bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3a6dc82a18924f60",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Terugverwijzing"
+            }
+          },
+          {
+            "id": "d188bd483680d67c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Uitgaande verwijzingen"
+            }
+          },
+          {
+            "id": "7591f2fb882ae283",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Labels"
+            }
+          },
+          {
+            "id": "b6db96892fa5c24f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Alle eigenschappen"
+            }
+          },
+          {
+            "id": "6cdc524929a223c2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Overzicht"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open snel wisselen": false,
+      "graph:Open grafiek weergave": false,
+      "canvas:Nieuw doek aanmaken": false,
+      "daily-notes:Open de notitie van vandaag": false,
+      "templates:Sjabloon invoegen": false,
+      "command-palette:Open opdrachtenpaneel": false,
+      "bases:Nieuwe basis maken": false
+    }
+  },
+  "active": "f2b22ce1db4dcf51",
+  "lastOpenFiles": [
+    "Sessions/Sessie 18.md",
+    "Sessions/Sessie 18.md.tmp.58700.a54a4d411a59",
+    "NPCs/Frederik Ishushan VII.md",
+    "_Te-controleren.md.tmp.59000.56cc00effbca",
+    "NPCs/Frederik Ishusun VII.md",
+    "Sessions/Sessie 17.md",
+    "Sessions/Sessie 16.md.tmp.59000.036d65b72c23",
+    "NPCs/Bazyr.md.tmp.59000.2e58283e3880",
+    "Sessions/Sessie 16.md.tmp.59000.196d886e3e0c",
+    "Sessions/Sessie 16.md.tmp.59000.5e2cbed4c519",
+    "Sessions/Sessie 16.md.tmp.59000.1b87004a9235",
+    "Sessions/Sessie 16.md.tmp.59000.ec2ef4ae9db4",
+    "Sessions/Sessie 16.md.tmp.59000.0353ad9d8f97",
+    "Party/Elekas.md",
+    "Party/Donno.md",
+    "_Verhaal.md",
+    "_Verhaal.md.tmp.56840.63a4a1455897",
+    "Locations/Verlichte hof.md",
+    "NPCs/Mist.md",
+    "Sessions/Sessie 16.md",
+    "Sessions/Sessie 15.md",
+    "Quests/Brief en amulet bezorgen aan Maaria Lavender.md",
+    "Locations/Nine Hells.md",
+    "Quests/Onschuld bewijzen.md",
+    "Quests/Potionrecepten ontcijferen voor Valencia.md",
+    "NPCs/Bart Waggelhelm.md",
+    "Sessions/Sessie 01.md",
+    "NPCs/Astan Erayax.md",
+    "Locations/Aldmaar.md",
+    "Locations/De Jonge Hazelnoot.md",
+    "Locations/Chez Marie.md",
+    "Locations/Frelsi.md",
+    "Sessions/Sessie 03.md",
+    "Locations/Smid van Gaeki.md",
+    "Sessions/Sessie 14.md",
+    "Sessions/Sessie 13.md"
+  ]
+}
