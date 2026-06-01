@@ -1,0 +1,9 @@
+# Niet pushen: groot en/of privé
+_inbox/
+.obsidian/
+
+# Lokale build-output / afhankelijkheden
+public/
+.quartz-cache/
+node_modules/
+.DS_Store

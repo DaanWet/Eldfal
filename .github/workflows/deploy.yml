@@ -1,0 +1,72 @@
+name: Publiceer Eldfal naar GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Vault uitchecken
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Quartz ophalen (v4)
+        run: git clone --depth 1 -b v4 https://github.com/jackyzha0/quartz.git quartz
+
+      - name: Eigen config + graph-aanpassing toepassen
+        run: |
+          cp .quartz-overrides/quartz.config.ts quartz/quartz.config.ts
+          cp .quartz-overrides/graph.inline.ts quartz/quartz/components/scripts/graph.inline.ts
+
+      - name: Notities naar Quartz kopieren (meta/DM uitsluiten)
+        run: |
+          rm -rf quartz/content
+          mkdir -p quartz/content
+          rsync -a \
+            --exclude '.git' --exclude '.github' --exclude '.obsidian' \
+            --exclude '.quartz-overrides' --exclude '_inbox' \
+            --exclude '_Index.md' --exclude '_Te-controleren.md' \
+            --exclude 'LEESMIJ-PUBLICEREN.md' --exclude '.gitignore' \
+            --exclude 'public' --exclude 'node_modules' --exclude '.quartz-cache' \
+            ./ quartz/content/
+          cp .quartz-overrides/index.md quartz/content/index.md
+
+      - name: Node installeren
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Bouwen
+        run: |
+          cd quartz
+          npm ci
+          npx quartz build
+
+      - name: Artifact uploaden
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: quartz/public
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Naar GitHub Pages publiceren
+        id: deployment
+        uses: actions/deploy-pages@v4
