@@ -30,6 +30,8 @@ jobs:
         run: |
           cp .quartz-overrides/quartz.config.ts quartz/quartz.config.ts
           cp .quartz-overrides/graph.inline.ts quartz/quartz/components/scripts/graph.inline.ts
+          cp .quartz-overrides/quartz.layout.ts quartz/quartz.layout.ts
+          cp .quartz-overrides/custom.scss quartz/quartz/styles/custom.scss
 
       - name: Notities naar Quartz kopieren (meta/DM uitsluiten)
         run: |

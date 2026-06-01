@@ -1,0 +1,10 @@
+@use "./base.scss";
+
+// Eldfal: interne links kleuren per categorie (op basis van het pad)
+a.internal[href*="NPCs/"]      { color: #1e88e5; }
+a.internal[href*="Locations/"] { color: #43a047; }
+a.internal[href*="Factions/"]  { color: #e53935; }
+a.internal[href*="Quests/"]    { color: #fb8c00; }
+a.internal[href*="Items/"]     { color: #8e24aa; }
+a.internal[href*="Party/"]     { color: #00897b; }
+a.internal[href*="Sessions/"]  { color: #757575; }

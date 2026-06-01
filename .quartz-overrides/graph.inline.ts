@@ -95,10 +95,10 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       v,
     ]),
   )
-  // Eldfal: verberg notities met een "_"-prefix (zoals _Verhaal) uit de graph
+  // Eldfal: toon in de graph alleen wereld-notities (geen tags, sessies, _-notities, index/folder-pagina's)
+  const allowedPrefixes = ["NPCs/", "Locations/", "Factions/", "Quests/", "Items/", "Party/"]
   for (const k of [...data.keys()]) {
-    const base = k.split("/").pop() ?? k
-    if (base.startsWith("_")) data.delete(k)
+    if (!allowedPrefixes.some((p) => k.startsWith(p))) data.delete(k)
   }
 
   const links: SimpleLinkData[] = []
@@ -200,15 +200,25 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   )
 
   // calculate color
+  // Eldfal: kleur knopen per categorie (zelfde kleuren als in Obsidian)
+  const categoryColors: Record<string, string> = {
+    "NPCs/": "#1e88e5",
+    "Locations/": "#43a047",
+    "Factions/": "#e53935",
+    "Quests/": "#fb8c00",
+    "Items/": "#8e24aa",
+    "Party/": "#00897b",
+  }
   const color = (d: NodeData) => {
-    const isCurrent = d.id === slug
-    if (isCurrent) {
+    if (d.id === slug) {
       return computedStyleMap["--secondary"]
-    } else if (visited.has(d.id) || d.id.startsWith("tags/")) {
-      return computedStyleMap["--tertiary"]
-    } else {
-      return computedStyleMap["--gray"]
     }
+    for (const prefix in categoryColors) {
+      if (d.id.startsWith(prefix)) {
+        return categoryColors[prefix]
+      }
+    }
+    return computedStyleMap["--gray"]
   }
 
   function nodeRadius(d: NodeData) {

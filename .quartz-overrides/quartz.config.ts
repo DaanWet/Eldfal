@@ -16,7 +16,7 @@ const config: QuartzConfig = {
       provider: null,
     },
     locale: "nl-NL",
-    baseUrl: "GEBRUIKERSNAAM.github.io/eldfal",
+    baseUrl: "daanwet.github.io/Eldfal",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
     theme: {
