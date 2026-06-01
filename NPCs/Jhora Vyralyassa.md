@@ -22,6 +22,7 @@ tags: [npc]
 
 ## Verschijningen
 - [[Sessie 14]] — de galabal van [[Deslas Vyralyassa]] (27 april) is ter ere van zijn afstuderen en toetreden tot de [[Zilveren Garde]].
+- [[Sessie 21]] — op de galabal kijkt hij boos naar [[Lily]].
 
 ## Notities
 -

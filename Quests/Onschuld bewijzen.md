@@ -1,6 +1,6 @@
 ---
 type: quest
-status: actief
+status: voltooid
 tags: [quest]
 ---
 
@@ -19,3 +19,4 @@ tags: [quest]
 ## Voortgang
 - [[Sessie 01]] — beschuldigd; 23u-deadline; spoor leidt naar [[Professor Nicolas]] in de sloppenwijk.
 - [[Sessie 03]] — bewijs getoond aan officier [[Valencia]] (dacht dat dit wel al voldoende ging zijn).
+- [[Sessie 23]] — **voltooid**: [[Valencia]] is dood, waardoor de onschuld van de party bewezen is. De party moet de gestolen goederen inleveren en terugkeren naar [[Frelsi]].

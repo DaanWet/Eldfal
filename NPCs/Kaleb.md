@@ -15,10 +15,10 @@ tags: [npc]
 - 
 
 ## Eerste verschijning
-
+[[Sessie 24]]
 
 ## Verschijningen
-- 
+- [[Sessie 24]] — komt met [[Hadja]] in de taverne in [[Gaeki]]; ruilt info over [[De nieuwe hemel]]. Noemt [[Lurx]] "Grux".
 
 ## Notities
 -

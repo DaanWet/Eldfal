@@ -8,3 +8,25 @@ a.internal[href*="Quests/"]    { color: #fb8c00; }
 a.internal[href*="Items/"]     { color: #8e24aa; }
 a.internal[href*="Party/"]     { color: #00897b; }
 a.internal[href*="Sessions/"]  { color: #757575; }
+
+// Eldfal: Obsidian-achtige properties-tabel bovenaan notities
+table.note-properties {
+  border-collapse: collapse;
+  margin: 0.4rem 0 1.2rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+table.note-properties th,
+table.note-properties td {
+  text-align: left;
+  padding: 0.1rem 1rem 0.1rem 0;
+  vertical-align: top;
+  border: none;
+  background: none;
+}
+table.note-properties th {
+  color: var(--gray);
+  font-weight: 600;
+  white-space: nowrap;
+  width: 1px;
+}

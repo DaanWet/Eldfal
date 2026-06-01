@@ -34,6 +34,12 @@ tags: [pc, party]
 - [[Sessie 13]] — ontdekt dat de brief voor [[Maaria Lavender]] (moeder van [[Lily]]) is en bezorgt hem in [[Gaeki]].
 - [[Sessie 14]] — doet onderzoek (WNHP, weerwolf, verdwenen onderzoeker); koopt een longsword; gast op de galabal.
 - [[Sessie 15]] — springt het portaal in; helpt [[Tazoj Baenana|Tazoj]] kalmeren net voor [[Gaeki]].
+- [[Sessie 16]] — cast alarm bij de overnachting; gaat mee langs de [[Tempel van Zulena]] en het [[Verlichte hof]].
+- [[Sessie 17]] — leest in de krantenhoek over een gebrandmerkte dark elf in [[Frelsi]].
+- [[Sessie 18]] — ontcijfert met Comprehend Languages [[Norma]]'s zandboodschap ("De Vos brengt het ei naar het kasteel"); ruilt met [[Mathis]] voor een Detect Magic-scroll.
+- [[Sessie 19]] — wordt samen met [[Lurx]] door [[Bazyr]] & [[Sarora|Surora]] gecharmd, en komt weer bij zinnen.
+- [[Sessie 20]] — hoort [[Mathis]]' duiding van het [[Amulet van Domo|amulet]] en [[Bart Waggelhelm|Bertus]]' verhaal.
+- [[Sessie 21]] — vermomt zich als half-elf ("Zanzarem Fenir" / "Galviel Fenir"); cast Detect Magic op een (ander) amulet (abjuration); wint de dans met [[Amara Menore|Amara]].
 
 ## Notities
 - De sessienotities zijn vanuit Elekas' perspectief geschreven ('ik').

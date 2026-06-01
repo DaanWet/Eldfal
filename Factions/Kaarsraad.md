@@ -20,3 +20,4 @@ tags: [factie]
 
 ## Notities
 - Leden gespecialiseerd in verschillende scholen van magie (abjuration, evocation, necromancy, enchantment, divination).
+- [[Sessie 21]]: tijdens de galabal wordt [[Frelsi]] aangevallen; de Kaarsraad vertrekt via een teleportation circle.

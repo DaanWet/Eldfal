@@ -7,7 +7,7 @@ tags: [locatie]
 # Tempel van Zulena
 
 ## Beschrijving
-- Tempel met bibliotheek.
+- Tempel met bibliotheek, gewijd aan de godheid [[Zulena]].
 
 ## Belangrijke personages
 - [[Nexi]]

@@ -27,6 +27,11 @@ tags: [pc, party]
 - [[Sessie 13]] — geneest de verlamde [[Tazoj Baenana|Tazoj]]; herenigt met haar moeder [[Maaria Lavender]] en blijft bij haar in [[Gaeki]].
 - [[Sessie 14]] — gast op de galabal; verkoopt [[Elekas]] een shortsword.
 - [[Sessie 15]] — springt het portaal in; checkt het 'andere plane'; vecht mee om [[Tazoj Baenana|Tazoj]] te kalmeren.
+- [[Sessie 16]] — vindt in het verlaten huis een briefje van [[Ilthias|Inthias]] aan [[Sarora|Surora]]; aan de portaal-plek groeien planten rond haar (band met de natuur).
+- [[Sessie 17]] — in haar huis komt [[Norma]] uit [[Donno]]'s ring; gaat mee naar de bibliotheek.
+- [[Sessie 18]] — betaalt schulden af bij [[Jori]]; kruipt met [[Elekas]] in de kast bij de val voor [[Bazyr]].
+- [[Sessie 19]] — vecht mee tegen [[Bazyr]] & [[Sarora|Surora]] in het [[Verlichte hof]].
+- [[Sessie 21]] — vermomt zich met [[Elekas]] als half-elf-koppel ("Zanzarem Fenir" / "Galviel Fenir") op de galabal; [[Jhora Vyralyassa|Jhora]] kijkt boos naar haar.
 
 ## Notities
 - Niet apart vermeld in de canon-Personenlijst, wel als familie/kennis genoemd.

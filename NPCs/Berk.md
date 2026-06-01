@@ -20,6 +20,7 @@ tags: [npc]
 
 ## Verschijningen
 - [[Sessie 14]] — laat de party binnen bij [[Deslas Vyralyassa]] en bespreekt de galabal-regeling (gasten vs. personeel).
+- [[Sessie 21]] — laat de party binnen voor de galabal.
 
 ## Notities
 -

@@ -20,6 +20,7 @@ tags: [npc]
 
 ## Verschijningen
 - [[Sessie 14]] — vermeld in een kanttekening (de dorpsgek van [[Gaeki]], een gnome).
+- [[Sessie 20]] — komt (als "Bertus") naar het café om te vertellen dat hij gevangen werd genomen door een cult met zwarte maskers met sterretjes (de sterrenclub [[De nieuwe hemel]]).
 
 ## Notities
-- Ook bekend als 'Bertus'. ❓ Welke naam canoniek is, is onzeker.
+- Ook bekend als 'Bertus' (canon: "Bertus aka Bart Waggelhelm") — beide namen zijn canoniek.

@@ -18,10 +18,10 @@ tags: [npc]
 - 
 
 ## Eerste verschijning
-
+[[Sessie 21]]
 
 ## Verschijningen
-- 
+- [[Sessie 21]] — op de galabal: danst (en wint) samen met [[Elekas]].
 
 ## Notities
 -

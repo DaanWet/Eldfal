@@ -30,6 +30,14 @@ In het [[Verlichte hof]] doodt de party [[Bazyr]] (incubus) en [[Sarora|Surora]]
 
 In [[Gaeki]] duidt [[Mathis]] het [[Amulet van Domo|amulet]] van [[Donno]] (een communicatiemiddel met een gevaarlijke necromancy-kant), en komt [[Bart Waggelhelm|Bertus]] vertellen dat hij gevangen werd genomen door een cult met sterren-maskers (vermoedelijk de sterrenclub [[De nieuwe hemel]]).
 
+Op de galabal van [[Deslas Vyralyassa]] (ter ere van [[Jhora Vyralyassa]]) treedt de vermomde party aan; [[Elekas]] wint de dans met [[Amara Menore|Amara]], maar tijdens de speech wordt [[Frelsi]] aangevallen en vertrekt de [[Kaarsraad]] via een teleportation circle.
+
+Na de galabal krijgen [[Lily]] & [[Elekas]] een brandend "brandmerk"; een [[Kaarsraad]]-wizard geeft hen een [[Magisch kompas]] en [[Sending stones]]. Terwijl 3 mensen naar [[Lurx]]' aliassen zoeken, volgt de party het kompas naar een huis met een kelder vol alchemie — en een elf met tentakels.
+
+In de kelder-dungeon verslaat de party de elf met tentakels (waarbij [[Donno]] contact maakt met de "extraterrestrial" [[Ghaal]]). Boven blijkt [[Valencia]] dood en de onschuld van de party bewezen: ze moeten de gestolen goederen inleveren en terug naar [[Frelsi]].
+
+In de taverne onthult [[Lurx]] aan [[Hadja]] & [[Kaleb]] dat hij "Men Lun"/"Thormund Goldhandle" is, een changeling die van de koning van de [[Ishushan dynastie]] stal. [[Gerald]] (de vader van [[Lily]]) blijkt door de [[Zilveren Garde]] opgepakt (verdacht van de aanslag op [[Frelsi]]); de party verschanst zich voor de confrontatie met [[Lurx]]' achtervolgers.
+
 ## Per sessie
 
 ### [[Sessie 01]] — Gevangen door de Zilveren Garde
@@ -106,4 +114,20 @@ Het gevecht met [[Bazyr]] en [[Sarora|Surora]] gaat door: beiden zetten [[Lurx]]
 
 ### [[Sessie 20]] — Het amulet, en Bertus' verhaal over een cult
 
-[[Mathis]] vertelt de party over het [[Amulet van Domo|amulet]] dat [[Donno]] draagt (oorspronkelijk van [[Domo]]): een soort communicatiemiddel, maar ook een gevaarlijke necromancy-combo. Later, in het café, komt [[Bart Waggelhelm|Bertus]] vertellen dat hij gevangen werd genomen door een cult met zwarte maskers met sterretjes (vermoedelijk de ❓sterrenclub [[De nieuwe hemel]]).
+[[Mathis]] vertelt de party over het [[Amulet van Domo|amulet]] dat [[Donno]] draagt (oorspronkelijk van [[Domo]]): een soort communicatiemiddel, maar ook een gevaarlijke necromancy-combo. Later, in het café, komt [[Bart Waggelhelm|Bertus]] vertellen dat hij gevangen werd genomen door een cult met zwarte maskers met sterretjes (de sterrenclub [[De nieuwe hemel]]).
+
+### [[Sessie 21]] — De galabal van Deslas
+
+De party bereidt zich met vermommingen voor op de galabal van [[Deslas Vyralyassa]] (ter ere van haar zoon [[Jhora Vyralyassa]]). [[Elekas]] cast Detect Magic op een (ander) amulet (abjuration). Op het feest spelen [[Tazoj Baenana|Tazoj]], [[Donno]] & [[Eches]] "chicken", wint [[Elekas]] de dans met [[Amara Menore|Amara]], en wordt tijdens de speech [[Frelsi]] aangevallen — de [[Kaarsraad]] vertrekt via een teleportation circle.
+
+### [[Sessie 22]] — Brandmerken, een kompas en een kelder
+
+Na de galabal krijgen [[Lily]] & [[Elekas]] een brandend "brandmerk" in de nek; een [[Kaarsraad]]-wizard geeft hen een [[Magisch kompas|kompas]] en [[Sending stones]]. In [[Frelsi]] is een grote aanval, en 3 mensen vragen naar [[Lurx]]' aliassen. De party geneest de zieke [[Eches]] (dochter van [[Bontyn Trollier|Botyn]], met nieuwe vriendin [[Fera]]) en volgt het kompas naar een huis met een oude gnome — en dalen af naar een kelder met een alchemy-set en een elf met tentakels.
+
+### [[Sessie 23]] — De kelder-dungeon en het nieuws uit Frelsi
+
+De party verslaat de elf met tentakels in de kelder (waar [[Donno]] down gaat en met een "extraterrestrial", [[Ghaal]], communiceert) en verkent een dungeon met o.a. een kapel voor [[Zulena]] en een fontein die monsters spawnt. Terug boven blijkt er iets niet te kloppen rond [[Eches]] en [[Fera]]. Het nieuws: [[Valencia]] is dood, waardoor de onschuld van de party bewezen is — ze moeten de gestolen goederen inleveren en terug naar [[Frelsi]].
+
+### [[Sessie 24]] — Lurx onthuld, en Gerald opgepakt
+
+In de taverne komen [[Hadja]] & [[Kaleb]] info ruilen; [[Lurx]] onthult dat hij zowel "Men Lun" als "Thormund Goldhandle" is, van de [[Ishushan dynastie]] komt, van de koning stal, én een changeling is. De party bezoekt opnieuw de dungeon (een depressieve geest; de gang mondt uit in de [[Tempel van Zulena]]) en verneemt dat [[Gerald]] (de vader van [[Lily]]) is opgepakt door de [[Zilveren Garde]] (verdacht van de aanslag op [[Frelsi]]). Ze verschansen zich voor de confrontatie met [[Lurx]]' achtervolgers.

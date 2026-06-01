@@ -11,7 +11,7 @@ tags: [pc, party]
 
 ## Beschrijving
 - Lid van de party.
-- Echte naam: Grux Mejak.
+- Echte naam: Grux Mejak. Blijkt een **changeling** te zijn (onthuld in [[Sessie 24]]).
 
 ## Rol in de party
 - Lid van de party.
@@ -36,6 +36,10 @@ tags: [pc, party]
 - [[Sessie 17]] — vecht 's nachts met een Incubus die [[Norma]] blijkt te zijn; zij onthult dat hij (als "Thormund Goldhandle" / "Men Lun") iets kostbaars gestolen heeft van [[Frederik Ishushan VII]] van de [[Ishushan dynastie]]. Een geluidsfragment met zijn stem: "Ga nu voor een paar dagen naar [[Gaeki]]…"
 - [[Sessie 18]] — gaat [[Norma]] achterna en bezoekt [[Sarora|Surora]] (die hulp nodig heeft tegen [[Bazyr]]).
 - [[Sessie 19]] — wordt samen met [[Elekas]] door [[Bazyr]] & [[Sarora|Surora]] tegen de party opgezet; gaat down, waarna de betovering breekt.
+- [[Sessie 20]] — (de party hoort van [[Bart Waggelhelm|Bertus]] over de cult).
+- [[Sessie 21]] — vermomt zich als "Askal Luro", een elf-muzikant van het hof van de [[Ishushan dynastie]]; komt een kwartier te laat op de galabal.
+- [[Sessie 22]] — 3 (nog onbekende) mensen vragen in [[Gaeki]] naar "Men Lun" / "Thormund Goldhandle"; afspraak in de taverne.
+- [[Sessie 24]] — onthult aan [[Hadja]] & [[Kaleb]] (en de party) dat hij zowel "Men Lun" als "Thormund Goldhandle" is, van de [[Ishushan dynastie]] komt, van de koning stal én een changeling is; vraagt hulp om zijn vriendin terug te zien (afspraak om middernacht).
 
 ## Notities
 - Vermommingen/aliassen in canon: 'Thormund Goldhandle' (dwerg, werkte voor de [[Ishushan dynastie]]) en 'Men Lun' (human; zou samen met Thormund iets gestolen hebben en weggelopen zijn).

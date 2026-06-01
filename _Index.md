@@ -23,6 +23,10 @@
 - [[Sessie 18]]
 - [[Sessie 19]]
 - [[Sessie 20]]
+- [[Sessie 21]]
+- [[Sessie 22]]
+- [[Sessie 23]]
+- [[Sessie 24]]
 
 ## Party / spelers
 
@@ -42,6 +46,7 @@
 - [[Bart Waggelhelm]]
 - [[Bazyr]]
 - [[Berk]]
+- [[Bontyn Trollier]]
 - [[Bovrin Oakborn]]
 - [[Burgemeester van Aldmaar]]
 - [[Deslas Vyralyassa]]
@@ -51,11 +56,13 @@
 - [[Eches]]
 - [[Elisia Davaluur]]
 - [[Elvis Mildski]]
+- [[Fera]]
 - [[Firbolg]]
 - [[Frederik Ishushan VII]]
 - [[Ganalor]]
 - [[Gerald]]
 - [[Gerda Zilverwoud]]
+- [[Ghaal]]
 - [[Gildi]]
 - [[Gurg]]
 - [[Hadja]]
@@ -102,6 +109,7 @@
 - [[WNHP]]
 - [[Xezzag]]
 - [[Zez]]
+- [[Zulena]]
 
 ## Locaties
 
@@ -156,4 +164,6 @@
 - [[Elemental blender]]
 - [[Geheugendrankjes van Professor Nicolas]]
 - [[Knuckles van Mist]]
+- [[Magisch kompas]]
 - [[Pet met Kyst-embleem]]
+- [[Sending stones]]

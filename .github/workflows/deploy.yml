@@ -32,6 +32,8 @@ jobs:
           cp .quartz-overrides/graph.inline.ts quartz/quartz/components/scripts/graph.inline.ts
           cp .quartz-overrides/quartz.layout.ts quartz/quartz.layout.ts
           cp .quartz-overrides/custom.scss quartz/quartz/styles/custom.scss
+          cp .quartz-overrides/Properties.tsx quartz/quartz/components/Properties.tsx
+          cp .quartz-overrides/index.ts quartz/quartz/components/index.ts
 
       - name: Notities naar Quartz kopieren (meta/DM uitsluiten)
         run: |
@@ -43,6 +45,7 @@ jobs:
             --exclude '_Index.md' --exclude '_Te-controleren.md' \
             --exclude 'LEESMIJ-PUBLICEREN.md' --exclude '.gitignore' \
             --exclude 'public' --exclude 'node_modules' --exclude '.quartz-cache' \
+            --exclude '/quartz' \
             ./ quartz/content/
           cp .quartz-overrides/index.md quartz/content/index.md
 

@@ -24,6 +24,7 @@ tags: [npc]
 - [[Sessie 07]] — gaat mee de tombe in en detecteert de 2 witte monsters.
 - [[Sessie 08]] — vraagt of [[Donno]] hem wil adopteren.
 - [[Sessie 10]] — springt mee in het portaal; vertelt [[Elekas]] dat [[Donno]] vastzit bij de garde.
+- [[Sessie 24]] — is bij de party in [[Gaeki]]; neemt met [[Lily]] afscheid van [[Maaria Lavender|Maaria]].
 
 ## Notities
 -

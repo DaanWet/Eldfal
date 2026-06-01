@@ -25,6 +25,7 @@ tags: [npc]
 - [[Sessie 09]] — stuurt een bericht: monsters mogelijk 'stealth'; nog steeds geen spoor van [[Aleyna Naezana|Aleyna]].
 - [[Sessie 10]] — geeft de party toestemming om bemachtigde voorwerpen te houden/afgeven; tipt over een galabal in [[Gaeki]] ([[Deslas Vyralyassa]]) en over een 'lens' die veilig gehouden moet worden.
 - [[Sessie 14]] — laat (via bericht) weten dat de galabal op 27 april is en verwijst de party naar [[Deslas Vyralyassa]].
+- [[Sessie 23]] — blijkt dood (aanval op de [[Zilveren Garde]] in [[Frelsi]]); daardoor is de onschuld van de party bewezen.
 
 ## Notities
 - Canon-spelling 'Valentia'; in de sessienotities 'Valencia' (zelfde persoon). [[Gildi]] volgt haar later op.
