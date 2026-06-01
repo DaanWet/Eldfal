@@ -19,6 +19,7 @@ tags: [npc]
 
 ## Verschijningen
 - [[Sessie 23]] — [[Donno]] gaat down in het keldergevecht en communiceert met [[Ghaal]].
+- [[Sessie 38]] — wekt [[Donno]] snel weer bij bewustzijn nadat [[Silvano Cervelli|Silvano]] hem knock-out sloeg — [[Donno]] betaalt hier een grote prijs voor.
 
 ## Notities
 -

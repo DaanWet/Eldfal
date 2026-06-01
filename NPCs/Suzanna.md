@@ -15,10 +15,10 @@ tags: [npc]
 - 
 
 ## Eerste verschijning
-
+[[Sessie 25]]
 
 ## Verschijningen
-- 
+- [[Sessie 25]] — sluit zich na het steeggevecht met [[Hadja]] & [[Kaleb]] bij de party aan; [[Deslas Vyralyassa|Deslas]] regelt dat [[Mirdin]] haar naar [[Lhe Thalas]] brengt.
 
 ## Notities
-- De zilveren garde ([[Mirdin]]) brengt Suzanna naar Lhe Thalas.
+- De [[Zilveren Garde]] ([[Mirdin]]) brengt Suzanna naar [[Lhe Thalas]].

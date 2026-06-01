@@ -15,10 +15,10 @@ tags: [npc]
 - 
 
 ## Eerste verschijning
-
+[[Sessie 25]]
 
 ## Verschijningen
-- 
+- [[Sessie 25]] — gesprek met de party op restaurant; helpt achterhalen dat het de middelste konvooi is.
 
 ## Notities
 -

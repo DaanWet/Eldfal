@@ -2,7 +2,7 @@
   "enableFeatures": {
     "graph": {
       "auto-enabled": false,
-      "tags": false,
+      "tags": true,
       "properties": false,
       "property-key": false,
       "links": false,
@@ -21,7 +21,7 @@
     },
     "localgraph": {
       "auto-enabled": false,
-      "tags": false,
+      "tags": true,
       "properties": false,
       "property-key": false,
       "links": false,
@@ -142,20 +142,16 @@
       "name": "Default state",
       "engineOptions": {
         "colorGroups": [],
-        "search": "",
+        "search": "-path:_ -path:Sessions  ",
         "hideUnresolved": false,
         "showAttachments": false,
         "showOrphans": true,
         "showTags": false,
-        "localBacklinks": true,
-        "localForelinks": true,
-        "localInterlinks": false,
-        "localJumps": 1,
         "lineSizeMultiplier": 1,
         "nodeSizeMultiplier": 1,
         "showArrow": false,
         "textFadeMultiplier": 0,
-        "centerStrength": 0.5187132489703118,
+        "centerStrength": 0.518713248970312,
         "linkDistance": 250,
         "linkStrength": 1,
         "repelStrength": 10
@@ -365,7 +361,7 @@
   "resetAfterChanges": false,
   "collapsedSettings": {
     "automation": true,
-    "tags": true,
+    "tags": false,
     "properties": true,
     "links": true,
     "arrows": true,

@@ -35,6 +35,10 @@ tags: [pc, party]
 - [[Sessie 17]] — doet weer "random shit" met portals.
 - [[Sessie 18]] — leert nog wat bij terwijl de party zich voorbereidt.
 - [[Sessie 19]] — geeft een ceremonie in de [[Tempel van Zulena]] over demons.
+- [[Sessie 26]] — krijgt de [[Rainbow stone]] (eenmalige protectie tegen magic) van [[Cassandra]].
+- [[Sessie 27]] — spot een portaal en breekt de deur (met geel driehoek) in; gaat met [[Donno]] door het portaal naar de [[Nine Hells]].
+- [[Sessie 30]] — krijgt de opdracht om iets kostbaars te stelen; vecht in de [[Lunacy Arena]] tegen [[Ucru]] (wordt gespaard na "sorry").
+- [[Sessie 41]] — onthoofdt [[Omar]] (die daarna door [[Donno]] zonder hoofd weer tot leven wordt gewekt).
 
 ## Notities
 - In sessie 4 genoteerd als drow 'Boenana' — vermoedelijk Tazoj Baenana (canon: Baenana).

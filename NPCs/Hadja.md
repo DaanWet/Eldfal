@@ -19,6 +19,7 @@ tags: [npc]
 
 ## Verschijningen
 - [[Sessie 24]] — komt met [[Kaleb]] in de taverne in [[Gaeki]]; ruilt info (zij geven info over [[De nieuwe hemel]], de party over 'Men Lun'). Noemt [[Lurx]] "Grux".
+- [[Sessie 25]] — gevecht met de party in een steegje; wordt verslagen.
 
 ## Notities
 -

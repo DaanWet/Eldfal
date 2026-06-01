@@ -20,6 +20,7 @@ tags: [npc]
 
 ## Verschijningen
 - [[Sessie 04]] — opdrachtgever van het contract dat de party krijgt voorgeschoteld.
+- [[Sessie 25]] — biedt de party haar excuses aan en geeft een beloning/compensatie.
 
 ## Notities
 -

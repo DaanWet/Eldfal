@@ -38,6 +38,40 @@ In de kelder-dungeon verslaat de party de elf met tentakels (waarbij [[Donno]] c
 
 In de taverne onthult [[Lurx]] aan [[Hadja]] & [[Kaleb]] dat hij "Men Lun"/"Thormund Goldhandle" is, een changeling die van de koning van de [[Ishushan dynastie]] stal. [[Gerald]] (de vader van [[Lily]]) blijkt door de [[Zilveren Garde]] opgepakt (verdacht van de aanslag op [[Frelsi]]); de party verschanst zich voor de confrontatie met [[Lurx]]' achtervolgers.
 
+Na een steeggevecht met [[Hadja]] & [[Kaleb]] sluit [[Suzanna]] zich aan. In [[Frelsi]] verontschuldigt kapitein [[Jenny]] zich; [[Gerald]], [[Osiris]] (vrouw van [[Ramses]]) en [[Aleyna Naezana|Aleyna]] blijken gevangen en worden naar [[Zhuburg]] overgeplaatst. Met hulp van [[Omar]] en info van [[Gildi]] overvalt de party het juiste konvooi.
+
+Uit de overvallen karren bevrijdt de party [[Aleyna Naezana|Aleyna]], [[Gerald|Gerald Frostblade]], [[Osiris]] en [[Cassandra]] (die items geeft, o.a. de [[Atlin amulet]] voor [[Lily]]). [[Aleyna Naezana|Aleyna]] ontsnapt, maar verklapt dat **[[Omar]] de opdrachtgever is**; in de schuilplaats van het [[Ontketend Verzet]] halen ze "zonmos" voor het medicijn van [[Omar]]'s zieke vrouw [[Johana Orihorn]].
+
+In het kamp doet de party alsof het zonmos mislukt is; [[Tazoj Baenana|Tazoj]] vindt een portaal achter een deur met een geel driehoek en gaat met [[Donno]] door naar de [[Nine Hells]], waar ze door [[Irene]] betrapt worden maar zich eruit praten. [[Ian Tesperen|Ian]] vraagt [[Elekas]] om opnieuw post te bezorgen.
+
+De party meldt [[Omar]] dat het portaal dicht is en neemt afscheid van [[Ramses]] & [[Osiris]]. In [[Frelsi]] vinden ze [[Professor Nicolas]] verstopt in zijn winkel (bang van [[Aleyna Naezana|Aleyna]]); hij wil het potion brouwen.
+
+Tijdens downtime wordt [[Elekas]] proficient in stealth; een brief van [[Ian Tesperen|Ian]] (voor [[Johana Orihorn]]) ontploft als een fireball. [[Omar]] & [[Aleyna Naezana|Aleyna]] geven een heist-opdracht ([[Magische items stelen voor Omar]]). Op zoek naar [[Ucru]] belandt de party in de [[Lunacy Arena]] onder [[Tweede voet|De Tweede Voet]].
+
+De party krijgt uit de [[Lunacy Arena]] (via [[Ucru]]) opdracht-enveloppen en beloningen ([[Lurx]]: zijn ziel transformeert voortaan mee met zijn uiterlijk; [[Donno]]: info over zijn familie). [[Held]] blijkt bij de slang [[Scylla]] (een Naga) in een paleis tussen [[Gaeki]] en [[Frelsi]] te zitten; in de [[Tempel van Zulena]] vinden ze het spoor van een Staff of defense. Onderweg naar [[Gaeki]] stuiten ze op een geteleporteerde rots met 3 grote wezens.
+
+Onderweg horen ze dat de [[Cervelli-familie|Cervelli-maffia]] [[Ska]] heeft overgenomen. In het domein van [[Scylla]] blijkt haar [[Staff of defense|staf]] jaren geleden gestolen door een man met een veer in kort bruin haar; [[Held]] (volgens [[Scylla]] de uitverkorene uit de profetie) blijft bij haar. In [[Gaeki]] arriveert [[Omar]] — die de [[Staff of defense|staf]] blijkt te hebben — en verdenkt [[Osiris]] van sabotage van het potion.
+
+[[Elekas]] haalt een pakketje (koker met scroll of sending + ink) bij de [[Zilveren Garde]]. In [[Johana Orihorn]]'s kamer vinden ze haar dat van een [[Rakshasa]] lijkt; bij de oude portaal-plek staat opnieuw een portaal (in de grond) naar de [[Nine Hells]], waar ze een devil met hellhounds verslaan en het portaal sluiten. [[Omar]] beweert [[Seppe Paereit]] niet te kennen.
+
+'s Nachts valt de cult [[De nieuwe hemel]] (gemaskerd, met sterrenbeeld-namen) het kamp aan; de party overmeestert er een paar. Het boek van [[Naisala]] toont een afbeelding van [[Omar]] met "ontvoeren" en 2 ontvoeringsopdrachten (de ❓"plejaden van [[Donno]]" en een onbekende elf). De party trekt naar de basis van [[De nieuwe hemel]] in [[Ska]].
+
+De party teleporteert naar [[Ska]] en infiltreert (vermomd, met codenamen) het kamp van [[De nieuwe hemel]], waar [[Broeder Hercules]] & [[Zuster Carina]] hen verwelkomen. [[Lurx]] (vermomd als [[Omar]]) wordt als gevangene naar de mijn geleid en doet zich voor als "Frederick".
+
+In het kamp bij [[Ska]] ontsnappen [[Lily]], [[Tazoj Baenana|Tazoj]] & [[Lurx]]; de party heeft een vrijwilliger nodig om [[Omar]]'s plaats in te nemen. 's Nachts leiden de 3 ouderlingen (voorop [[Broeder Hercules]]) een sterren-lezing, waarbij de sterren een **Orb** vormen die [[Elekas]] eerder in een boek in [[Omar]]'s kamer zag.
+
+[[Ian Tesperen|Ian]] contacteert [[Elekas]] via sending stone. In het kamp arriveert "[[De sterrenbelofte]]" (een zwartharige tabaxi); de party stookt [[De nieuwe hemel]] op tegen de mijnbewakers en wordt uitgenodigd voor de "[[De gloed wacht|gloedwacht]]", met als eerste opdracht de **Orb** te stelen uit de kluis van [[Giovanni Servelli]].
+
+De party haalt de [[Orb]] (gemaakt om draken aan te trekken; [[Lurx]] attuned eraan) en vindt notities over "nachtklauw" / true resurrection (in [[Johana Orihorn|Joanna]]'s hand) en over [[Barbel Bravehorn]] van de tempel van [[Atheus]] in [[Frelsi]].
+
+De [[Zilveren Garde]] omsingelt het kamp; [[De sterrenbelofte]] blijkt een **[[Rakshasa]]**, die onthult dat [[Omar]] de party gebruikte (Omar ontsnapt). Via een teleport-scroll met drakenschub teleporteert de party — met [[Donno]]'s vriend [[Bardoo]] en pleegouders [[Orla]] & [[Edgar]] — naar de lair van een blauwe draak; [[Silvano Cervelli]] slaat [[Donno]] knock-out, die door [[Ghaal]] (tegen een prijs) gewekt wordt.
+
+Bij de blauwe draak onthult de (nu vriendelijke) [[Rakshasa]] dat zij de plaats van de gestorven [[Johana Orihorn|Joanna]] (aan "nachtklauw", een ziekte) innam, en dat **[[Omar]]** [[Aleyna Naezana|Aleyna]] inhuurde, [[WNHP]] expres liet gaan en zelf de aanslag op [[Frelsi]] pleegde. De [[Blauwe draak]] drinkt 3 potions en versterkt; hij wil de party houden, maar ze ontsnappen na een gevecht.
+
+Na de ontsnapping (kobold-achtervolging) blijkt het kamp verlaten; richting [[Helbuurt]] ontmoet de party de **[[Stone Giants]]**, wiens reus [[Asdart]] aan [[Nachtklauw|nachtklauw]] lijdt en door [[Lily]] genezen wordt. De party staat nu bij hen in het krijt en wil [[Omar]] met hun hulp verslaan.
+
+In [[Helbuurt]] verslaat de party de teruggekeerde [[Omar]] (met de [[Stone Giants]]); [[Tazoj Baenana|Tazoj]] onthoofdt hem en [[Donno]] wekt hem (zonder hoofd) weer tot leven. Ze sluiten een pact met drakenjager **[[Thordan Dragonslayer]]**: hij helpt de blauwe draak in [[Ska]] doden voor een derde van het goud, de party krijgt eerste keuze op de magische artefacten.
+
 ## Per sessie
 
 ### [[Sessie 01]] — Gevangen door de Zilveren Garde
@@ -131,3 +165,71 @@ De party verslaat de elf met tentakels in de kelder (waar [[Donno]] down gaat en
 ### [[Sessie 24]] — Lurx onthuld, en Gerald opgepakt
 
 In de taverne komen [[Hadja]] & [[Kaleb]] info ruilen; [[Lurx]] onthult dat hij zowel "Men Lun" als "Thormund Goldhandle" is, van de [[Ishushan dynastie]] komt, van de koning stal, én een changeling is. De party bezoekt opnieuw de dungeon (een depressieve geest; de gang mondt uit in de [[Tempel van Zulena]]) en verneemt dat [[Gerald]] (de vader van [[Lily]]) is opgepakt door de [[Zilveren Garde]] (verdacht van de aanslag op [[Frelsi]]). Ze verschansen zich voor de confrontatie met [[Lurx]]' achtervolgers.
+
+### [[Sessie 25]] — Suzanna sluit aan, en een konvooi-overval
+
+Na een gevecht met [[Hadja]] & [[Kaleb]] in een steegje sluit [[Suzanna]] zich bij de party aan. Via [[Deslas Vyralyassa|Deslas]] en een teleportation circle gaan ze naar [[Frelsi]], waar kapitein [[Jenny]] zich verontschuldigt. [[Gerald]] blijkt (met [[Osiris]], de vrouw van [[Ramses]], en [[Aleyna Naezana|Aleyna]]) gevangen en wordt naar [[Zhuburg]] overgeplaatst. Met hulp van [[Omar]] en info van [[Gildi]] overvalt de party het juiste konvooi.
+
+### [[Sessie 26]] — Bevrijdingen, Cassandra's items en Omar onthuld
+
+Uit de overvallen karren bevrijdt de party [[Aleyna Naezana|Aleyna]], [[Gerald|Gerald Frostblade]], [[Osiris]] (vrouw van [[Ramses]]) en [[Cassandra]] (die 3 items geeft). [[Aleyna Naezana|Aleyna]] (de mislukking van [[Professor Nicolas]]' experiment) ontsnapt, maar vertelt [[Lily]] dat **[[Omar]] de opdrachtgever is**. In de schuilplaats van het [[Ontketend Verzet]] halen ze "zonmos" (tegen vele schorpioenen) als ingrediënt voor het medicijn van [[Omar]]'s vrouw.
+
+### [[Sessie 27]] — Een portaal, de Nine Hells en Irene
+
+Terug in het kamp doet de party alsof het zonmos-halen mislukt is. [[Tazoj Baenana|Tazoj]] heeft een portaal gespot; achter een deur met een geel driehoek gaat hij met [[Donno]] door een portaal naar de [[Nine Hells]], waar ze door [[Irene]] betrapt worden maar zich eruit praten ("lullen"). [[Ian Tesperen|Ian]] contacteert [[Elekas]] voor een nieuwe bezorging.
+
+### [[Sessie 28]] — Afscheid, en Nicolas die zich verstopt
+
+De party meldt [[Omar]] dat het portaal gesloten is en neemt afscheid van [[Ramses]] & [[Osiris]] (afscheidsbriefje + goud). In [[Frelsi]] blijkt [[Professor Nicolas]] verdwenen; via een bericht van [[Omar]] vinden ze hem verstopt in zijn winkel. Hij wil helpen (het potion brouwen) maar is bang van [[Aleyna Naezana|Aleyna]].
+
+### [[Sessie 29]] — Een ontploffende brief en de Lunacy Arena
+
+Tijdens downtime wordt [[Elekas]] proficient in stealth en krijgt hij van [[Ian Tesperen|Ian]] een brief voor [[Johana Orihorn]] (die later als een fireball ontploft). [[Omar]] & [[Aleyna Naezana|Aleyna]] geven de party de opdracht om magische items te stelen (in [[Helbuurt]] en [[De Put]]). Op zoek naar [[Ucru]] in [[Tweede voet|De Tweede Voet]] valt de party in de [[Lunacy Arena]], verslaat een grote kikker en mag een vraag/daad vragen.
+
+### [[Sessie 30]] — Beloningen uit de arena, en het spoor van Scylla
+
+De party krijgt uit de [[Lunacy Arena]] (via [[Ucru]]) 5 enveloppen met opdrachten die uitgevoerd moeten worden om hun wensen vervuld te krijgen; als beloning transformeert voortaan ook [[Lurx]]' ziel mee met zijn uiterlijk en krijgt [[Donno]] info over zijn familie. [[Held]] blijkt bij de slang [[Scylla]] (een Naga) in een paleis tussen [[Gaeki]] en [[Frelsi]] te zitten. In de [[Tempel van Zulena]] vinden ze info: een Staff of defense wordt bewaakt door een Guardian Naga op een halve dag van [[Gaeki]]. Onderweg botsen ze op een geteleporteerde rots met 3 grote wezens.
+
+### [[Sessie 31]] — Scylla's domein, en Omar met de staf
+
+Onderweg horen ze dat de Cervelli-familie/maffia [[Ska]] heeft overgenomen. In het domein van [[Scylla]] (via een steen-trapdoor en 2 puzzelkamers) vertelt zij dat haar [[Staff of defense|staf]] jaren geleden gestolen werd door een man met een veer in kort bruin haar; [[Held]] blijft bij haar. In [[Gaeki]] blijkt [[Maaria Lavender|Maaria]] bij [[Gerald]] te zijn en arriveert [[Omar]] — die [[Scylla]]'s [[Staff of defense|staf]] blijkt te hebben.
+
+### [[Sessie 32]] — Rakshasa-haar en een devil uit het portaal
+
+[[Elekas]] haalt een pakketje (een koker met een scroll of sending + ink) bij de [[Zilveren Garde]]. In het kamp onderzoeken ze de kamer van [[Johana Orihorn]] en vinden haar (op de grond en in het bed) dat van een [[Rakshasa]] lijkt te zijn. Bij de oude portaal-plek staat opnieuw een portaal naar de [[Nine Hells]] (nu in de grond); [[Donno]] ziet er een devil met hellhounds, dat ze nipt verslaan en het portaal sluiten.
+
+### [[Sessie 33]] — De sterrenclub valt het kamp aan
+
+'s Nachts valt de cult [[De nieuwe hemel]] (gemaskerd, met sterrenbeeld-namen) het kamp aan; de party overmeestert een paar leden. In het boek van [[Naisala]] staat een afbeelding van [[Omar]] met "ontvoeren" erbij, en 2 ontvoeringsopdrachten (o.a. de ❓"plejaden van [[Donno]]" en een onbekende elf). De party besluit naar de basis van [[De nieuwe hemel]] in [[Ska]] te gaan.
+
+### [[Sessie 34]] — Infiltratie van het kamp in Ska
+
+De party teleporteert naar [[Ska]] (een rijke stad) en bespioneert het kamp van [[De nieuwe hemel]]. Vermomd en met codenamen gaan ze het kamp in; [[Broeder Hercules]] & [[Zuster Carina]] verwelkomen hen. [[Lurx]] (vermomd als [[Omar]]) wordt als "gevangene" naar de mijn geleid en doet zich daar voor als "Frederick" om te ontsnappen.
+
+### [[Sessie 35]] — De sterren-lezing en de Orb
+
+[[Lily]], [[Tazoj Baenana|Tazoj]] & [[Lurx]] ontsnappen; de party wordt op een lijn gecontroleerd en [[Elekas]] duwt iemand naar voor als vrijwilliger om [[Omar]]'s plaats in de mijn in te nemen. 's Nachts leiden de 3 ouderlingen (voorop [[Broeder Hercules|Hercules]]) een "sterren-lezing", waarbij de sterren een gezicht en daarna een **Orb** vormen — een Orb die [[Elekas]] eerder in een boek in [[Omar]]'s kamer zag.
+
+### [[Sessie 36]] — De sterrenbelofte en een orb-heist
+
+[[Ian Tesperen|Ian]] contacteert [[Elekas]] via sending stone. In het kamp arriveert "de sterrenbelofte" (een zwartharige tabaxi) met een bende van 20. De party stookt [[De nieuwe hemel]] op tegen de mijnbewakers; [[Lily]] & [[Elekas]] worden uitgenodigd voor de "[[De gloed wacht|gloedwacht]]" met als eerste opdracht: de **Orb** stelen uit de kluis van [[Giovanni Servelli]].
+
+### [[Sessie 37]] — De Orb gestolen (en attuned)
+
+De party gaat door naar de volgende kamer om de [[Orb]] te halen. Ze vinden notities (in [[Johana Orihorn|Joanna]]'s hand) over "nachtklauw" — dat vaak op undead voorkomt — en "true resurrection", plus papieren over [[Barbel Bravehorn]] (een vrouwelijke dwerg van de tempel van [[Atheus]] in [[Frelsi]]). De [[Orb]] blijkt gemaakt om draken aan te trekken; [[Tazoj Baenana|Tazoj]] opent hem en [[Lurx]] attuned eraan.
+
+### [[Sessie 38]] — De Sterrenbelofte (een Rakshasa), Omars verraad en de teleport naar de draak
+
+Na de heist brengt de party [[Omar]] naar [[Ska]] voor een confrontatie met [[De sterrenbelofte]] — die een **[[Rakshasa]]** blijkt. De [[Zilveren Garde]] omsingelt het kamp. De Rakshasa onthult dat [[Omar]] de party voor egoïstische doeleinden gebruikt heeft en gooit hen een teleport-scroll (met een drakenschub) toe; [[Silvano Cervelli]] mengt zich, [[Omar]] ontsnapt. [[Donno]] bevrijdt [[Bardoo]], [[Orla]] & [[Edgar]] uit de mijn maar wordt door [[Silvano Cervelli|Silvano]] knock-out geslagen ([[Ghaal]] wekt hem — tegen een prijs). De party teleporteert naar de lair van een **blauwe draak**.
+
+### [[Sessie 39]] — Omars waarheid, en de blauwe draak
+
+Bij de blauwe draak ([[Lair van de donkerblauwe draak|"Hare Majesteit"]]) onthult de (nu vriendelijke) [[Rakshasa]] dat zij de plaats van de gestorven [[Johana Orihorn|Joanna]] innam (Johana stierf aan "nachtklauw") en dat **[[Omar]]** [[Aleyna Naezana|Aleyna]] inhuurde, de seriemoordenaar [[WNHP]] expres liet gaan en zelf de aanslag op [[Frelsi]] pleegde. Dieper in het ravijn (vol koboldenlijken die aan nachtklauw stierven, [[Safirkristallen]]) drinkt de draak 3 potions en versterkt; hij wil de party houden — er volgt een gevecht en ze ontsnappen net.
+
+### [[Sessie 40]] — Ontsnapping, en de Stone Giants
+
+Door de ontsnapping slaan de kobolds alarm en zetten een achtervolging in (met obstakels zoals een **electrified lake** en een **rockslide**). Het kamp blijkt verlaten; de party trekt richting [[Helbuurt]]. Onderweg ontmoeten ze de **Stone Giants** — die vragen naar **rode verf** en spreken over de **Stormgrot** — en die vrienden hebben die aan [[Nachtklauw|nachtklauw]] lijden. [[Donno]] controleert twee kobolds; [[Lily]] geneest er één als bewijs, maar die sterft zodra [[Donno]] de controle verliest. Uiteindelijk geneest [[Lily]] de reus **[[Asdart]]**. De party staat nu bij hen in het krijt en besluit [[Omar]] naar hen te lokken om hem (met hulp van de Stone Giants) te verslaan.
+
+### [[Sessie 41]] — Omar verslagen, en het pact met Thordan Dragonslayer
+
+[[Omar]] komt aan in een wolk zwarte rook, maar ziet er niet goed uit; samen met de **[[Stone Giants]]** verslaat de party hem — [[Tazoj Baenana|Tazoj]] onthoofdt hem, waarna [[Donno]] hem (zonder hoofd) terug tot leven wekt. De party reist door naar [[Helbuurt]], passeert na een stevige controle de poort en overnacht in taverne **[[De Zachte Rees]]**. Ze zoeken **[[Thordan Dragonslayer]]** op in de **[[Drakenhalle]]**: hij legt de geschiedenis van zijn rijke, invloedrijke stichtersfamilie uit (de nonkel van zijn nonkel sloeg de laatste draak; iedereen denkt dat draken uitgestorven zijn). Als 7e kind wil hij zich bewijzen en jaagt op draken. De party vertelt hem (bijna) alles; hij gaat mee naar [[Ska]] om de blauwe draak te doden, voor 1/3 van het goud en de eerste keuze uit de magische artefacten voor de party.

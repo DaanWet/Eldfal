@@ -15,10 +15,10 @@ tags: [npc]
 - 
 
 ## Eerste verschijning
-
+[[Sessie 25]]
 
 ## Verschijningen
-- 
+- [[Sessie 25]] — brengt [[Suzanna]] naar [[Lhe Thalas]] (geregeld door [[Deslas Vyralyassa|Deslas]]).
 
 ## Notities
 -

@@ -4,117 +4,18 @@
     "type": "split",
     "children": [
       {
-        "id": "c9f5127f6da7a73b",
+        "id": "0f1ae774b6ccf2ea",
         "type": "tabs",
         "children": [
           {
-            "id": "f2b22ce1db4dcf51",
+            "id": "17e48d301e336aa8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Party/Donno.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Donno"
-            },
-            "group": "dc00970efdd87dc8"
-          }
-        ]
-      },
-      {
-        "id": "458bd28c2f4da328",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "14905853851f3e0d",
-            "type": "leaf",
-            "state": {
-              "type": "localgraph",
-              "state": {
-                "file": "Party/Donno.md",
-                "options": {
-                  "collapse-filter": true,
-                  "search": "-path:_ -path:\"Sessions/\"",
-                  "localJumps": 1,
-                  "localBacklinks": true,
-                  "localForelinks": true,
-                  "localInterlinks": true,
-                  "showTags": false,
-                  "showAttachments": false,
-                  "hideUnresolved": false,
-                  "collapse-color-groups": true,
-                  "colorGroups": [
-                    {
-                      "query": "tag:#locatie",
-                      "color": {
-                        "a": 1,
-                        "rgb": 4431943
-                      }
-                    },
-                    {
-                      "query": "path:\"NPCs\"",
-                      "color": {
-                        "a": 1,
-                        "rgb": 2001125
-                      }
-                    },
-                    {
-                      "query": "path:\"Factions\"",
-                      "color": {
-                        "a": 1,
-                        "rgb": 15022389
-                      }
-                    },
-                    {
-                      "query": "path:\"Quests\"",
-                      "color": {
-                        "a": 1,
-                        "rgb": 16485376
-                      }
-                    },
-                    {
-                      "query": "path:\"Items\"",
-                      "color": {
-                        "a": 1,
-                        "rgb": 9315498
-                      }
-                    },
-                    {
-                      "query": "path:\"Party\"",
-                      "color": {
-                        "a": 1,
-                        "rgb": 35195
-                      }
-                    },
-                    {
-                      "query": "path:\"Sessions\"",
-                      "color": {
-                        "a": 1,
-                        "rgb": 7697781
-                      }
-                    }
-                  ],
-                  "collapse-display": true,
-                  "showArrow": false,
-                  "textFadeMultiplier": 0,
-                  "nodeSizeMultiplier": 1.01875,
-                  "lineSizeMultiplier": 1,
-                  "collapse-forces": true,
-                  "centerStrength": 0.518713248970312,
-                  "repelStrength": 10,
-                  "linkStrength": 1,
-                  "linkDistance": 250,
-                  "scale": 0.9999999999999991,
-                  "close": false
-                }
-              },
-              "icon": "lucide-git-fork",
-              "title": "Grafiek van Donno"
-            },
-            "group": "dc00970efdd87dc8"
+              "title": "Nieuw tabblad"
+            }
           }
         ]
       }
@@ -275,43 +176,43 @@
       "bases:Nieuwe basis maken": false
     }
   },
-  "active": "0c15f107a1266408",
+  "active": "17e48d301e336aa8",
   "lastOpenFiles": [
-    "_Te-controleren.md.tmp.31776.0687d889d47d",
-    "Sessions/Sessie 24.md",
-    "_Te-controleren.md.tmp.62472.5ce0d0497dfb",
-    "NPCs/Zulena.md",
-    "NPCs/Ghaal.md",
-    "Sessions/Sessie 23.md",
-    "Sessions/Sessie 23.md.tmp.62472.a458c6fbfdb2",
-    "NPCs/Fera.md",
-    "NPCs/Bontyn Trollier.md",
-    "_Te-controleren.md.tmp.60824.f4d96695c18d",
-    "Items/Sending stones.md",
-    "Items/Magisch kompas.md",
-    "NPCs/Twea.md",
-    "NPCs/Bobryn.md",
-    "Sessions/Sessie 22.md",
-    "Sessions/Sessie 22.md.tmp.60824.540b41d4b8ac",
-    "_Te-controleren.md.tmp.6972.3ed37a943da6",
-    "Sessions/Sessie 21.md",
-    "Sessions/Sessie 21.md.tmp.6972.8f6251a36b7d",
-    "_Te-controleren.md.tmp.54244.f5e4c253d497",
-    "Sessions/Sessie 20.md",
-    "Sessions/Sessie 20.md.tmp.54244.7113a03c8a04",
-    "_Te-controleren.md.tmp.61396.33976f882a4c",
-    "Sessions/Sessie 19.md.tmp.61396.4a907cf17c75",
-    "Sessions/Sessie 19.md",
-    "LEESMIJ-PUBLICEREN.md",
-    "Sessions/Sessie 18.md",
-    "NPCs/Frederik Ishushan VII.md",
-    "NPCs/Frederik Ishusun VII.md",
-    "Sessions/Sessie 17.md",
-    "Party/Elekas.md",
-    "Party/Donno.md",
-    "_Verhaal.md",
-    "Locations/Verlichte hof.md",
-    "NPCs/Mist.md",
-    "Sessions/Sessie 16.md"
+    "_Te-controleren.md.tmp.65076.6d3e80d70135",
+    "_Te-controleren.md.tmp.30640.ef28af2cb36e",
+    "Locations/Drakenhalle.md",
+    "Locations/De Zachte Rees.md",
+    "Sessions/Sessie 41.md",
+    "_Te-controleren.md.tmp.30640.24e4128bc36c",
+    "Items/Nachtklauw.md.tmp.30640.42f6e9595825",
+    "NPCs/Asdart.md",
+    "NPCs/Arlo.md",
+    "Locations/Lhe Thalas.md",
+    "_Te-controleren.md.tmp.59696.bb6f391bdff9",
+    "NPCs/Amara Menore.md",
+    "Locations/Nobelhuis.md",
+    "Factions/Familie Vyralyassa.md",
+    "_Te-controleren.md.tmp.66828.39d6ad19a622",
+    "NPCs/Maisula.md",
+    "_LEESMIJ-PUBLICEREN.md",
+    "Sessions/Sessie 33.md",
+    "Sessions/Sessie 33.md.tmp.66828.1fb7f793b03c",
+    "_Te-controleren.md.tmp.67748.9f0e087d090e",
+    "Sessions/Sessie 32.md",
+    "Factions/Cervelli-familie.md",
+    "_Te-controleren.md.tmp.63796.e281de901810",
+    "Factions/Coralli-familie.md",
+    "Sessions/Sessie 31.md",
+    "Items/Staff of defense.md",
+    "NPCs/Scylla.md",
+    "Sessions/Sessie 30.md",
+    "NPCs/Arno Greenhands.md",
+    "_Te-controleren.md.tmp.45060.c9cf5883bb02",
+    "Quests/Magische items stelen voor Omar.md",
+    "Locations/Lunacy Arena.md",
+    "NPCs/Ucru.md",
+    "NPCs/Arno Greenhuls.md",
+    "Sessions/Sessie 29.md",
+    "_Te-controleren.md.tmp.58592.c9816dbea0a8"
   ]
 }

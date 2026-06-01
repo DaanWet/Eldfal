@@ -25,6 +25,8 @@ tags: [npc]
 - [[Sessie 14]] — kookt voor de party en neemt hen mee naar een rituele plek buiten [[Gaeki]].
 - [[Sessie 16]] — laat aan de portaal-plek planten rond [[Lily]] groeien.
 - [[Sessie 24]] — [[Lily]] & [[Held]] nemen afscheid van haar (terwijl haar man [[Gerald]] door de [[Zilveren Garde]] is opgepakt).
+- [[Sessie 30]] — blijkt (met [[Gerald]]) in het kamp van het [[Ontketend Verzet]] te zijn.
+- [[Sessie 31]] — een briefje aan haar deur zegt dat ze bij [[Gerald]] is.
 
 ## Notities
 - Spellingsvarianten: 'Maaria' (canon), 'Maria'/'Mari' (sessie 4).

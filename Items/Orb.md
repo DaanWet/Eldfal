@@ -1,0 +1,16 @@
+---
+type: item
+tags: [item]
+---
+
+# Orb
+
+## Beschrijving
+- Een bol die (volgens notities) gemaakt is om **draken aan te trekken**: elke Orb zou voor 1 draak gemaakt zijn, en gegeven worden aan de meest charismatische persoon.
+- Verbonden aan [[De nieuwe hemel]] / de sterren-lezing ([[Elekas]] zag de Orb eerder in een boek in [[Omar]]'s kamer).
+
+## In bezit van
+- De party (sinds [[Sessie 37]]); [[Lurx]] is eraan **attuned**. Lag eerder in de kluis van [[Giovanni Servelli]].
+
+## Gevonden in
+[[Sessie 37]] (gestolen uit [[Giovanni Servelli]]'s kluis).

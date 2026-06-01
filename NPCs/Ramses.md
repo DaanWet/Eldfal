@@ -16,10 +16,11 @@ tags: [npc]
 - 
 
 ## Eerste verschijning
-
+[[Sessie 25]]
 
 ## Verschijningen
-- 
+- [[Sessie 25]] — wenkt de party in [[Frelsi]] ("psst, zoek je jullie [[Gerald]]?"); zijn vrouw [[Osiris]] zit gevangen.
+- [[Sessie 28]] — neemt met [[Osiris]] afscheid (laat een briefje en wat goud achter).
 
 ## Notities
-- 'Osiris' (zijn vrouw) heeft geen eigen canon-entry.
+- Zijn vrouw is [[Osiris]] (zie aparte notitie).

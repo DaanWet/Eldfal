@@ -40,6 +40,7 @@ tags: [pc, party]
 - [[Sessie 19]] — wordt samen met [[Lurx]] door [[Bazyr]] & [[Sarora|Surora]] gecharmd, en komt weer bij zinnen.
 - [[Sessie 20]] — hoort [[Mathis]]' duiding van het [[Amulet van Domo|amulet]] en [[Bart Waggelhelm|Bertus]]' verhaal.
 - [[Sessie 21]] — vermomt zich als half-elf ("Zanzarem Fenir" / "Galviel Fenir"); cast Detect Magic op een (ander) amulet (abjuration); wint de dans met [[Amara Menore|Amara]].
+- [[Sessie 29]] — wordt proficient in stealth (training bij [[Ian Tesperen|Ian]]); opent een brief van [[Ian Tesperen|Ian]] die als een fireball ontploft; belandt met de party in de [[Lunacy Arena]].
 
 ## Notities
 - De sessienotities zijn vanuit Elekas' perspectief geschreven ('ik').

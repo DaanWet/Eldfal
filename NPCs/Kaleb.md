@@ -19,6 +19,7 @@ tags: [npc]
 
 ## Verschijningen
 - [[Sessie 24]] — komt met [[Hadja]] in de taverne in [[Gaeki]]; ruilt info over [[De nieuwe hemel]]. Noemt [[Lurx]] "Grux".
+- [[Sessie 25]] — gevecht met de party in een steegje; wordt verslagen.
 
 ## Notities
 -

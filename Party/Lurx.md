@@ -40,6 +40,10 @@ tags: [pc, party]
 - [[Sessie 21]] — vermomt zich als "Askal Luro", een elf-muzikant van het hof van de [[Ishushan dynastie]]; komt een kwartier te laat op de galabal.
 - [[Sessie 22]] — 3 (nog onbekende) mensen vragen in [[Gaeki]] naar "Men Lun" / "Thormund Goldhandle"; afspraak in de taverne.
 - [[Sessie 24]] — onthult aan [[Hadja]] & [[Kaleb]] (en de party) dat hij zowel "Men Lun" als "Thormund Goldhandle" is, van de [[Ishushan dynastie]] komt, van de koning stal én een changeling is; vraagt hulp om zijn vriendin terug te zien (afspraak om middernacht).
+- [[Sessie 30]] — krijgt in de [[Lunacy Arena]] als beloning dat voortaan ook zijn ziel mee transformeert als hij zijn uiterlijk verandert (changeling); belt met [[Held]].
+- [[Sessie 34]] — vermomt zich als [[Omar]] om het kamp van [[De nieuwe hemel]] in [[Ska]] te infiltreren; wordt als gevangene naar de mijn geleid en doet zich daar voor als "Frederick" om te ontsnappen.
+- [[Sessie 37]] — wordt **attuned** aan de [[Orb]] (nadat [[Tazoj Baenana|Tazoj]] hem opent).
+- [[Sessie 39]] — gaat invisible tijdens het gevecht met de [[Blauwe draak]]; de party ontsnapt net.
 
 ## Notities
 - Vermommingen/aliassen in canon: 'Thormund Goldhandle' (dwerg, werkte voor de [[Ishushan dynastie]]) en 'Men Lun' (human; zou samen met Thormund iets gestolen hebben en weggelopen zijn).

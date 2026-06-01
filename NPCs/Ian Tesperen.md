@@ -22,6 +22,10 @@ tags: [npc]
 - [[Sessie 04]] — geeft de party een envelop (brief + amulet) om naar [[Maaria Lavender]] in [[Gaeki]] te brengen; bevestigt dat het eventueel in orde is via [[Jenny]].
 - [[Sessie 10]] — geeft [[Elekas]] stealth-training in [[Frelsi]] (die faalt).
 - [[Sessie 11]] — traint [[Elekas]] in een verlaten gebouw (eerste notch gehaald); tipt dat de elemental blender bij [[Bellum]] te krijgen is.
+- [[Sessie 27]] — contacteert [[Elekas]] om opnieuw post te bezorgen.
+- [[Sessie 29]] — traint [[Elekas]] tot proficient in stealth; geeft hem een brief voor [[Johana Orihorn]] die als een fireball ontploft (onduidelijk of het een val voor [[Johana Orihorn]] is of een protectie die [[Elekas]] triggerde); reageert ongemakkelijk op vragen over [[Seppe Paereit]].
+- [[Sessie 31]] — contacteert [[Elekas]] voor een status-update en geeft een pakketje voor [[Gaeki]].
+- [[Sessie 36]] — contacteert [[Elekas]] 's nachts via een sending stone.
 
 ## Notities
 - In sessie 1 gespeld als 'Ian Tepeseren' (variant).
