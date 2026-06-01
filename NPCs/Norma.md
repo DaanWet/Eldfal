@@ -23,7 +23,7 @@ tags: [npc]
 ## Verschijningen
 - [[Sessie 16]] — de party ontmoet haar in een taverne in [[Gaeki]] (nadat [[Lurx]] haar zag lopen); ze gaat mee naar het verlaten huis en blijft mee overnachten.
 - [[Sessie 17]] — verbergt zich in [[Donno]]'s ring; 's nachts blijkt zij de Incubus / blauwe tiefling te zijn. Onthult dat ze een Ishushan spion is en dat [[Lurx]] iets gestolen heeft; wordt vastgebonden.
-- [[Sessie 18]] — de party laat haar lopen (met enkel haar ❓kleren) en volgt haar met een ❓scrying-spell; ze tekent een coderaadsel in het zand: "De Vos brengt het ei naar het kasteel".
+- [[Sessie 18]] — de party laat haar lopen (met enkel haar kleren) en volgt haar met een scrying-spell; ze tekent een coderaadsel in het zand: "De Vos brengt het ei naar het kasteel".
 
 ## Notities
 -

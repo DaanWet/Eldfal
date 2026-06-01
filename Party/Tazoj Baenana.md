@@ -31,6 +31,10 @@ tags: [pc, party]
 - [[Sessie 13]] — raakt verlamd na het drinken van een potion van [[Vrij]]; door [[Lily]] genezen.
 - [[Sessie 14]] — loopt random weg tijdens het ontbijt; wordt voor de galabal ingedeeld als personeel.
 - [[Sessie 15]] — springt het portaal in; na [[Bazyr]]'s verdwijning keert hij zich tegen de party tot hij gekalmeerd wordt.
+- [[Sessie 16]] — blijft met [[Donno]] & [[Norma]] overnachten bij het verlaten huis.
+- [[Sessie 17]] — doet weer "random shit" met portals.
+- [[Sessie 18]] — leert nog wat bij terwijl de party zich voorbereidt.
+- [[Sessie 19]] — geeft een ceremonie in de [[Tempel van Zulena]] over demons.
 
 ## Notities
 - In sessie 4 genoteerd als drow 'Boenana' — vermoedelijk Tazoj Baenana (canon: Baenana).

@@ -34,6 +34,8 @@ tags: [pc, party]
 - [[Sessie 15]] — cast een spell om [[Bazyr]] te incapaciteren.
 - [[Sessie 16]] — gaat als enige het [[Verlichte hof]] binnen en spreekt [[Sarora|Surora]]; zegt dat de party geen schrik moet hebben als ze [[Bazyr]] zien.
 - [[Sessie 17]] — vecht 's nachts met een Incubus die [[Norma]] blijkt te zijn; zij onthult dat hij (als "Thormund Goldhandle" / "Men Lun") iets kostbaars gestolen heeft van [[Frederik Ishushan VII]] van de [[Ishushan dynastie]]. Een geluidsfragment met zijn stem: "Ga nu voor een paar dagen naar [[Gaeki]]…"
+- [[Sessie 18]] — gaat [[Norma]] achterna en bezoekt [[Sarora|Surora]] (die hulp nodig heeft tegen [[Bazyr]]).
+- [[Sessie 19]] — wordt samen met [[Elekas]] door [[Bazyr]] & [[Sarora|Surora]] tegen de party opgezet; gaat down, waarna de betovering breekt.
 
 ## Notities
 - Vermommingen/aliassen in canon: 'Thormund Goldhandle' (dwerg, werkte voor de [[Ishushan dynastie]]) en 'Men Lun' (human; zou samen met Thormund iets gestolen hebben en weggelopen zijn).

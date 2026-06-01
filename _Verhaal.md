@@ -24,7 +24,11 @@ Terug in [[Gaeki]] leidt een briefje in een verlaten huis de party naar het "ver
 
 [[Norma]] blijkt geen bondgenoot: ze is een blauwe tiefling en spion van de [[Ishushan dynastie]], die ontdekt dat [[Lurx]] (onder de aliassen "Thormund Goldhandle" en "Men Lun") iets kostbaars van [[Frederik Ishushan VII]] gestolen heeft. De party overmeestert en bindt haar vast.
 
-[[Norma]] wordt vrijgelaten en gevolgd; ze laat een coderaadsel achter ("De Vos brengt het ei naar het kasteel"). Bij een nachtelijke val in het [[Verlichte hof]] toont [[Bazyr]] zich als een **incubus** en blijkt [[Sarora|Surora]] een ❓**succubus**.
+[[Norma]] wordt vrijgelaten en gevolgd; ze laat een coderaadsel achter ("De Vos brengt het ei naar het kasteel"). Bij een nachtelijke val in het [[Verlichte hof]] toont [[Bazyr]] zich als een **incubus** en blijkt [[Sarora|Surora]] een **succubus**.
+
+In het [[Verlichte hof]] doodt de party [[Bazyr]] (incubus) en [[Sarora|Surora]] (succubus) en levert de lijken af bij de [[Tempel van Zulena]] en de [[Zilveren Garde]].
+
+In [[Gaeki]] duidt [[Mathis]] het [[Amulet van Domo|amulet]] van [[Donno]] (een communicatiemiddel met een gevaarlijke necromancy-kant), en komt [[Bart Waggelhelm|Bertus]] vertellen dat hij gevangen werd genomen door een cult met sterren-maskers (vermoedelijk de sterrenclub [[De nieuwe hemel]]).
 
 ## Per sessie
 
@@ -92,6 +96,14 @@ Terug in [[Gaeki]] geeft de party [[Elvis Mildski]] een interview en ontmoet [[N
 
 [[Norma]] blijkt zich in [[Donno]]'s ring te kunnen verbergen. In de krantenhoek leest [[Elekas]] over een bewusteloze, gebrandmerkte dark elf in [[Frelsi]] (gerucht: [[WNHP]] / [[Ontketend Verzet]]). 's Nachts vecht [[Lurx]] met een Incubus die [[Norma]] blijkt te zijn — een blauwe tiefling en spion van de Ishushan koninklijke familie. Ze onthult dat [[Lurx]] (als "Thormund Goldhandle" / "Men Lun") iets gestolen heeft van [[Frederik Ishushan VII]]; de party bindt haar vast.
 
-### [[Sessie 18]] — Een scroll, een coderaadsel en Bazyr op het kozijn
+### [[Sessie 18]] — Een scroll, een coderaadsel en Bazyr op het terras
 
-De party laat [[Norma]] lopen en probeert haar te volgen; via [[Mathis]] regelen ze een "Detect Magic"-scroll. [[Norma]] tekent een coderaadsel in het zand ("De Vos brengt het ei naar het kasteel"). Na een ceremonie en bezoeken aan [[Jori]] en [[Sarora|Surora]] zetten ze 's nachts een val op bij [[Sarora|Surora]] — waar [[Bazyr]] als Tiefling op het kozijn verschijnt, boos wordt en zich als **incubus** toont (en zegt dat [[Sarora|Surora]] een **succubus** is).
+De party laat [[Norma]] lopen en probeert haar te volgen; via [[Mathis]] regelen ze een "Detect Magic"-scroll. [[Norma]] tekent een coderaadsel in het zand ("De Vos brengt het ei naar het kasteel"). Na een ceremonie en bezoeken aan [[Jori]] en [[Sarora|Surora]] zetten ze 's nachts een val op bij [[Sarora|Surora]] — waar [[Bazyr]] als Tiefling op het terras verschijnt, boos wordt en zich als **incubus** toont (en zegt dat [[Sarora|Surora]] een **succubus** is).
+
+### [[Sessie 19]] — Het gevecht in het verlichte hof
+
+Het gevecht met [[Bazyr]] en [[Sarora|Surora]] gaat door: beiden zetten [[Lurx]] en [[Elekas]] tegen de party op, tot [[Lurx]] neervalt en de betovering breekt. De party doodt [[Sarora|Surora]] (en [[Bazyr]]) en brengt de lijken naar de [[Tempel van Zulena]] en de [[Zilveren Garde]]. De volgende dag houdt [[Tazoj Baenana|Tazoj]] een ceremonie over demons.
+
+### [[Sessie 20]] — Het amulet, en Bertus' verhaal over een cult
+
+[[Mathis]] vertelt de party over het [[Amulet van Domo|amulet]] dat [[Donno]] draagt (oorspronkelijk van [[Domo]]): een soort communicatiemiddel, maar ook een gevaarlijke necromancy-combo. Later, in het café, komt [[Bart Waggelhelm|Bertus]] vertellen dat hij gevangen werd genomen door een cult met zwarte maskers met sterretjes (vermoedelijk de ❓sterrenclub [[De nieuwe hemel]]).

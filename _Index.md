@@ -21,6 +21,8 @@
 - [[Sessie 16]]
 - [[Sessie 17]]
 - [[Sessie 18]]
+- [[Sessie 19]]
+- [[Sessie 20]]
 
 ## Party / spelers
 
