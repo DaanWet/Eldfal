@@ -17,3 +17,4 @@ tags: [item]
 
 ## Notities
 - [[Sessie 42]]: de party zoekt "de bol" op de verstopplek, maar die is verdwenen; ze vinden een afgekrabbelde vissegraat en voetsporen (met schoenen) richting de haven. ❓Of dit dezelfde Orb is, is onzeker.
+- [[Sessie 43]]: de party herneemt de Orb ("de bol") uit een standbeeld in de [[Kuo-toa grot]] (op de plaats van één tiet) — dit is de eerder verdwenen Orb. (De tweede, bestofte bol is de aparte [[Orb of direction]].)

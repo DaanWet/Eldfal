@@ -45,6 +45,7 @@
 - [[Sessie 40]]
 - [[Sessie 41]]
 - [[Sessie 42]]
+- [[Sessie 43]]
 
 ## Party / spelers
 
@@ -111,6 +112,7 @@
 - [[Kaleb]]
 - [[Kimmy Davaluur]]
 - [[Krelxiakurgl Primash]]
+- [[Kuo-toa]]
 - [[Lindys Beakaren]]
 - [[Maaria Lavender]]
 - [[Mathis]]
@@ -165,6 +167,7 @@
 - [[Helbuurt]]
 - [[Jagershut]]
 - [[Kachel en Kroeg]]
+- [[Kuo-toa grot]]
 - [[Kyst]]
 - [[Lair van de donkerblauwe draak]]
 - [[Landgoed van de Cervelli-familie]]
@@ -218,6 +221,7 @@
 - [[Nachtklauw]]
 - [[Naraka splinters]]
 - [[Orb]]
+- [[Orb of direction]]
 - [[Pet met Kyst-embleem]]
 - [[Rainbow stone]]
 - [[Schort met bloed]]

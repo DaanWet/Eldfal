@@ -32,7 +32,7 @@ tags: [sessie]
 - In [[Ska]] zien we tijdens het lopen onze eigen gezichten op **"Gezocht"-posters** hangen.
 - [[Tazoj Baenana|Tazoj]] komt (invisible via [[Lurx]]) bij het landgoed aan, maar ziet [[Ucru]] zitten met een "hoorn". [[Lurx]] laat een **unseen servant** het embleem binnenleggen.
 - Daarna zoeken we een portaal voor [[Tazoj Baenana|Tazoj]] langs de kust (boven de stad).
-    - [[Donno]] vindt een (half onder water) ingang in de rotswand, gaat binnen door een ondergelopen gang, en ziet licht en **visachtige beesten** (**kuo-toa**) die hem aanvallend achtervolgen tot hij kan ontsnappen.
+    - [[Donno]] vindt een (half onder water) ingang in de rotswand, gaat binnen door een ondergelopen gang, en ziet licht en **visachtige beesten** ([[Kuo-toa|kuo-toa]]) die hem aanvallend achtervolgen tot hij kan ontsnappen.
 
 ## Ontmoete personages
 - [[Ian Tesperen]] (wil de [[Rakshasa]] definitief doden; geeft [[Naraka splinters]]; risico uit de [[Kaarsraad]])

@@ -74,6 +74,8 @@ In [[Helbuurt]] verslaat de party de teruggekeerde [[Omar]] (met de [[Stone Gian
 
 In [[Ska]] wil [[Ian Tesperen|Ian]] de rondwarende [[Rakshasa]] definitief doden (via de [[Nine Hells]] of kunstmatige slaap) en geeft de party [[Naraka splinters]]. Via de triton [[Shadryn]] teleporteren ze — op voorwaarde dat ze een embleem (als dat van [[Silvano Cervelli]]) terugleggen in het [[Landgoed van de Cervelli-familie]]. De [[Orb|bol]] blijkt verdwenen; [[Lurx]] laat het embleem via een unseen servant binnenleggen en [[Donno]] wordt bij een onderwater-ingang door visachtige beesten achtervolgd.
 
+De party duikt de [[Kuo-toa grot]] in, verslaat de [[Kuo-toa]] en neemt de [[Orb|bol]] uit een standbeeld; [[Tazoj Baenana|Tazoj]] laat de overlevenden hen aanbidden en steelt hun loot. In de hoek vinden ze een tweede bol, de [[Orb of direction]], en nemen een long rest.
+
 ## Per sessie
 
 ### [[Sessie 01]] — Gevangen door de Zilveren Garde
@@ -239,3 +241,7 @@ Door de ontsnapping slaan de kobolds alarm en zetten een achtervolging in (met o
 ### [[Sessie 42]] — Ians plan tegen de Rakshasa, en het embleem terug naar de Cervelli's
 
 [[Ian Tesperen|Ian]] wil praten: hij vermoedt al lang dat er weer een [[Rakshasa]] Eldfal teistert. De [[Rakshasa]] die nu rondloopt zou ooit al gedood zijn door de echte [[Johana Orihorn|Johanna Orihorn]] (& [[Omar]]) — normaal voor Rakshasa's, die na een (onbekend) voorval in de [[Nine Hells]] terugkeren. [[Ian Tesperen|Ian]] had eigenlijk een plan om deze definitief te doden, maar mag haar (na een verloren proces) niet onderzoeken en riskeert uit de [[Kaarsraad]] gezet te worden. Opties om een Rakshasa te doden: doden in de [[Nine Hells]], of levend maar bewusteloos houden (kunstmatige slaap). Hij geeft de party **[[Naraka splinters]]** (huid van een raksasha doorboren om het magie-niveau te verminderen; iedereen krijgt er 4). Via een bericht van [[Thordan Dragonslayer|Thordan]] teleporteren ze — met hulp van de triton **[[Shadryn]]** — naar [[Frelsi]] en dan naar [[Ska]], op voorwaarde dat ze een **embleem** (lijkt op dat van [[Silvano Cervelli]]) terugleggen in het landgoed van de [[Cervelli-familie]]. De [[Orb|bol]] blijkt verdwenen van de verstopplek. Bij het landgoed (waar [[Ucru]] zit) laat [[Lurx]] via een unseen servant het embleem binnenleggen; daarna zoekt [[Donno]] een onderwater-ingang in de rotswand en wordt door visachtige beesten achtervolgd.
+
+### [[Sessie 43]] — De kuo-toa grot en de bol in het standbeeld
+
+De party gaat samen naar beneden om de **[[Kuo-toa]]** te "onderzoeken" en zwemt naar de ingang van de [[Kuo-toa grot|grot]]. Ze komen ongemerkt door de ondergelopen grot en vallen toch direct aan: de eerste [[Kuo-toa]] wordt gedood, de andere gevangen. In de kamer erna (achter een waterval) blijken er meer te zijn; de gevangen kuo-toa ontsnapt aan controle en roept de anderen. Na een stevig gevecht met duidelijke overhand nemen ze de **[[Orb|bol]]** (die in het standbeeld staat, op de plaats van één tiet — het is de eerder verdwenen [[Orb]]). [[Tazoj Baenana|Tazoj]] laat de overige [[Kuo-toa]] hen aanbidden en steelt al hun loot. In de hoek vinden ze nog een tweede, bestofte bol → de **[[Orb of direction]]**. Daarna nemen ze een long rest.
