@@ -22,3 +22,4 @@ tags: [factie]
 
 ## Notities
 - [[Kachel en Kroeg|Kapitein]] [[Jenny]] is opdrachtgever. Werd later aangevallen door het [[Ontketend Verzet]] (waarbij [[Valencia]] stierf).
+- [[Sessie 42]]: volgens [[Thordan Dragonslayer|Thordan]]'s bericht kon de party dezelfde dag met de Zilveren Garde teleporteren.

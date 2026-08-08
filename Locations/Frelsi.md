@@ -20,6 +20,7 @@ tags: [locatie]
 ## Gebeurtenissen
 - [[Sessie 01]] — de party wordt vastgebonden wakker bij de zilveren garde, beschuldigd van moord & diefstal en in een cel gedropt.
 - [[Sessie 03]] — de party komt via het riool boven in Frelsi en gaat naar taverne Kachel & Kroeg.
+- [[Sessie 42]] — [[Shadryn]]'s teleport zet de party eerst (foutief) neer in Frelsi, daarna net buiten de stadsmuren.
 
 ## Notities
 - Sub-locaties: [[Bellum]], [[Tweede voet]], [[Kachel en Kroeg]], [[Smederij van Dori]].

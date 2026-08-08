@@ -14,6 +14,7 @@ tags: [locatie]
 
 ## Gebeurtenissen
 - [[Sessie 15]] — de party springt door het portaal achter [[Donno]] aan en ontmoet er [[Bazyr]].
+- [[Sessie 42]] — genoemd in [[Ian Tesperen|Ian]]'s plan: een [[Rakshasa]] keert via de Nine Hells terug en kan er definitief gedood worden.
 
 ## Notities
 - Verbonden met de Material Plane via het portaal dat [[Tazoj Baenana|Tazoj]] in [[Frelsi]] vond ([[Sessie 10]]).

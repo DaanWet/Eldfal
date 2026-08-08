@@ -26,6 +26,7 @@ tags: [npc]
 - [[Sessie 32]] — de party onderzoekt haar kamer in het kamp: er ligt haar (op de grond en in het bed) dat van een [[Rakshasa]] lijkt te zijn.
 - [[Sessie 37]] — de party vindt notities (in haar handschrift) over "nachtklauw" (op undead) en "true resurrection".
 - [[Sessie 39]] — de [[Rakshasa]] onthult dat [[Johana Orihorn|Johanna]] is gestorven (aan nachtklauw) en dat zij haar plaats innam.
+- [[Sessie 42]] — genoemd: samen met [[Omar]] zou de echte Johanna de rondwarende [[Rakshasa]] ooit al eens gedood hebben.
 
 ## Notities
 -

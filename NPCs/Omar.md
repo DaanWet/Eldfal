@@ -31,6 +31,7 @@ tags: [npc]
 - [[Sessie 39]] — volgens de [[Rakshasa]]: [[Omar]] huurde [[Aleyna Naezana|Aleyna]] in, liet de seriemoordenaar [[WNHP]] expres gaan (ten gunste van het [[Ontketend Verzet]]) en pleegde zelf de aanslag op [[Frelsi]].
 - [[Sessie 40]] — de party besluit hem naar zich toe te lokken om hem (met de [[Stone Giants]]) te verslaan.
 - [[Sessie 41]] — komt aan in een wolk zwarte rook (ziet er slecht uit); door de party + [[Stone Giants]] verslagen, door [[Tazoj Baenana|Tazoj]] onthoofd en daarna door [[Donno]] (zonder hoofd) weer tot leven gewekt.
+- [[Sessie 42]] — genoemd: de [[Rakshasa]] zou ooit al gedood zijn door de echte [[Johana Orihorn|Johanna]] & Omar; [[Ian Tesperen|Ian]] spreekt over het gevecht tussen Omar, Johanna & de Rakshasa.
 
 ## Notities
 - Komt twee keer voor in canon (hier samengevoegd). Getrouwd met [[Johana Orihorn]].
