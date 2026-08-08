@@ -39,6 +39,7 @@ tags: [pc, party]
 - [[Sessie 27]] — spot een portaal en breekt de deur (met geel driehoek) in; gaat met [[Donno]] door het portaal naar de [[Nine Hells]].
 - [[Sessie 30]] — krijgt de opdracht om iets kostbaars te stelen; vecht in de [[Lunacy Arena]] tegen [[Ucru]] (wordt gespaard na "sorry").
 - [[Sessie 41]] — onthoofdt [[Omar]] (die daarna door [[Donno]] zonder hoofd weer tot leven wordt gewekt).
+- [[Sessie 42]] — gaat (invisible via [[Lurx]]) naar het [[Landgoed van de Cervelli-familie]] maar ziet [[Ucru]] zitten; de party zoekt een portaal voor hem langs de kust.
 
 ## Notities
 - In sessie 4 genoteerd als drow 'Boenana' — vermoedelijk Tazoj Baenana (canon: Baenana).

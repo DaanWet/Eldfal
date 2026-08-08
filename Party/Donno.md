@@ -40,6 +40,7 @@ tags: [pc, party]
 - [[Sessie 33]] — foltert de gevangengenomen cultisten; in het cult-boek staat een ontvoeringsopdracht over de ❓"plejaden van Donno".
 - [[Sessie 40]] — controleert twee kobolds als bewijs voor de [[Stone Giants]]; één wordt door [[Lily]] genezen, maar sterft zodra Donno de controle verliest.
 - [[Sessie 41]] — wekt [[Omar]] (zonder hoofd) weer tot leven nadat [[Tazoj Baenana|Tazoj]] hem onthoofd heeft.
+- [[Sessie 42]] — vindt een half-onderwater ingang in de rotswand langs de kust bij [[Ska]]; wordt in de ondergelopen gang achtervolgd door visachtige beesten (kuo-toa) en ontsnapt.
 
 ## Notities
 - Spelling 'Donno'/'Donnu' wisselt.

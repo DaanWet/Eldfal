@@ -44,6 +44,7 @@
 - [[Sessie 39]]
 - [[Sessie 40]]
 - [[Sessie 41]]
+- [[Sessie 42]]
 
 ## Party / spelers
 
@@ -133,6 +134,7 @@
 - [[Scylla]]
 - [[Seppe Paereit]]
 - [[Shadow demon]]
+- [[Shadryn]]
 - [[Silvano Cervelli]]
 - [[Sirus]]
 - [[Suzanna]]
@@ -165,6 +167,7 @@
 - [[Kachel en Kroeg]]
 - [[Kyst]]
 - [[Lair van de donkerblauwe draak]]
+- [[Landgoed van de Cervelli-familie]]
 - [[Lhe Thalas]]
 - [[Lunacy Arena]]
 - [[Nine Hells]]
@@ -213,6 +216,7 @@
 - [[Knuckles van Mist]]
 - [[Magisch kompas]]
 - [[Nachtklauw]]
+- [[Naraka splinters]]
 - [[Orb]]
 - [[Pet met Kyst-embleem]]
 - [[Rainbow stone]]

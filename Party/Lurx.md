@@ -50,3 +50,4 @@ tags: [pc, party]
 - [[Suzanna]] is een vriendin van Lurx; [[Hadja]] en [[Kaleb]] zoeken naar 'Men Lun'.
 - Geen aparte notities voor de aliassen (zelfde personage).
 - [[Sessie 17]] bevestigt dit in-verhaal: een geluidsfragment met Lurx' stem koppelt "Thormund Goldhandle"/"Men Lun" aan een diefstal bij [[Frederik Ishushan VII]] van de [[Ishushan dynastie]].
+- [[Sessie 42]] — maakt [[Tazoj Baenana|Tazoj]] invisible en laat via een **unseen servant** het embleem binnenleggen in het [[Landgoed van de Cervelli-familie]].

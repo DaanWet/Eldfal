@@ -19,6 +19,7 @@ tags: [npc]
 
 ## Verschijningen
 - [[Sessie 38]] — door de [[Rakshasa]] tegen de [[Zilveren Garde]] gekeerd; krijgt daarna weer controle en slaat [[Donno]] knock-out.
+- [[Sessie 42]] — het **embleem** dat de party (voor [[Shadryn]]) terug moet leggen in het [[Landgoed van de Cervelli-familie]] lijkt op dat wat hij droeg.
 
 ## Notities
 -

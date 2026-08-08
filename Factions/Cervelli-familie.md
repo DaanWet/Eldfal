@@ -14,6 +14,7 @@ tags: [factie]
 
 ## Relatie tot de party
 - [[Sessie 31]]: 2 mensen op een splitsing vertellen de party erover.
+- [[Sessie 42]]: de party legt (via [[Shadryn]]'s taak) een **embleem** terug in het [[Landgoed van de Cervelli-familie]]; het lijkt op dat van [[Silvano Cervelli]].
 
 ## Notities
 -

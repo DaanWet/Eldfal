@@ -23,6 +23,7 @@ tags: [npc]
 
 ## Verschijningen
 - [[Sessie 41]] — pact om de blauwe draak in [[Ska]] te doden.
+- [[Sessie 42]] — stuurt bericht dat de party vandaag met de [[Zilveren Garde]] kan teleporteren, of morgen via een vriend ([[Shadryn]]).
 
 ## Notities
 -
